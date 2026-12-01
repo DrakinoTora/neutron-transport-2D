@@ -61,13 +61,13 @@ The full flowchart (labels in Indonesian) is in [`FlowChartMC.png`](FlowChartMC.
 | `Tugas_Pengganti_UAS_519179 _nonanalog.ipynb` | Results for 100,000 particles, non-analog |
 | `Tugas Pengganti UAS - 2025.pdf` | Assignment description (in Indonesian) |
 | `FlowChartMC.png`, `FlowChartMC.vsdx` | Flowchart |
-| `<MAT>-<MT>.html` | Cross-section data |
+| `data/<MAT>-<MT>.html` | Cross-section data |
 
 ## Cross-Section Data
 
 From the **JEFF-4.0** library: tables of energy (eV) against **microscopic cross section (barn)** with linear interpolation.
 
-File names follow `MAT-MT.html`, where `MT = 1` is total and `MT = 2` is elastic scattering.
+Data files are in the `data/` folder. File names follow `MAT-MT.html`, where `MT = 1` is total and `MT = 2` is elastic scattering.
 
 | Nuclide | MAT | Total | Elastic | Maximum energy | Used |
 | --- | --- | --- | --- | --- | --- |
